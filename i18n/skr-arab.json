@@ -1,8 +1,21 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"imagemap_description": "ایں تصویر بارے"
+	"imagemap_desc": "<code>&lt;imagemap&gt;</code> ٹیگ ورت تے کلائنٹ سائیڈ کلک ایبل تصویر نقشیاں دی اجازت ݙیندے",
+	"imagemap_no_image": "خرابی: پہلی سطر وچ تصویر مقرر کرݨی پوسے۔",
+	"imagemap_invalid_image": "خرابی: تصویر غلط یا غیر موجود ہے۔",
+	"imagemap_bad_image": "خرابی: ایں صفحے تے تصویر دی اجازت کائنی۔",
+	"imagemap_no_link": "خرابی: سطر $1 دے اخیر تے کوئی درست لنک نہیں لبھیا۔",
+	"imagemap_invalid_title": "خرابی: سطر $1 تے لنک وچ غلط سرناواں۔",
+	"imagemap_missing_coord": "خرابی: سطر $1 تے شکل کیتے کافی کوآرڈینیٹس کائنی۔",
+	"imagemap_unrecognised_shape": "غلطی: لائن $1 تے غیر شناخت شدہ شکل، ہر لائن انہاں وچوں ہک نال شروع تھیوݨی چاہیدی ہے: <code>default</code>، <code>rect</code>، <code>circle</code> یا <code>poly</code>۔",
+	"imagemap_invalid_coord": "غلطی: لائن $1 تے غلط نقطہ، عدد ہووݨا چاہیدے۔",
+	"imagemap_invalid_desc": "غلطی: غلط desc وضاحت، انہاں وچوں ہک ہووݨی چاہیدی ہے: <code>$1</code>۔",
+	"imagemap_description": "ایں تصویر بارے",
+	"imagemap_desc_types": "اُتے سڄے، ہیٹھ سڄے، ہیٹھ کھٻے، اُتے کھٻے، کوئی کائنی",
+	"imagemap_poly_odd": "غلطی: لائن $1 تے طاق تعداد نقاط آلا poly لبھیا"
 }
